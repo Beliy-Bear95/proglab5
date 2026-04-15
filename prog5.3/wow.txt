@@ -1,0 +1,33 @@
+add
+Ноутбук
+10.5
+20.3
+50000
+NB-001
+KILOGRAMS
+Иван Петров
+1990-05-15
+180
+75
+germany
+
+add
+Смартфон
+5.0
+15.7
+30000
+PH-002
+PCS
+Мария Сидорова
+1995-08-20
+165
+55
+GERMANY
+
+filter_greater_than_part_number
+
+show
+
+save
+
+info
